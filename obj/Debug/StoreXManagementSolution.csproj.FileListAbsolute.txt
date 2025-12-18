@@ -1,0 +1,40 @@
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmChangePassword.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmCustomerManagement.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmEmployeeManagement.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmGoodsReceipt.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.frmLogin.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmMainAdmin.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmMainSales.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmMainWarehouse.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmProductManagement.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmReports.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmSales.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.Properties.Resources.resources
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\bin\Debug\StoreXManagementSolution.exe.config
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\bin\Debug\StoreXManagementSolution.exe
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\bin\Debug\StoreXManagementSolution.pdb
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.exe
+C:\Users\Admin\Desktop\Bài Làm Ẩn Danh\bản nháp\StoreXManagementSolution\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.pdb
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\bin\Debug\StoreXManagementSolution.exe.config
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\bin\Debug\StoreXManagementSolution.exe
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\bin\Debug\StoreXManagementSolution.pdb
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.csproj.AssemblyReference.cache
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmChangePassword.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmCustomerManagement.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmEmployeeManagement.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmGoodsReceipt.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.frmLogin.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmMainAdmin.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmMainSales.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmMainWarehouse.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmProductManagement.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmReports.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.GUI.frmSales.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.Properties.Resources.resources
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.csproj.GenerateResource.cache
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.csproj.CoreCompileInputs.cache
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.exe
+C:\Users\NGUYEN TUAN ANH\OneDrive\Documents\CODE DATABASE\DDD_DangNgocChinh_Visual1\StoreXManagementSolution\obj\Debug\StoreXManagementSolution.pdb
